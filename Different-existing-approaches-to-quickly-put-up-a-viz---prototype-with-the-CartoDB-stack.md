@@ -22,6 +22,8 @@ With complete Bower/Grunt setup
 
 - [Basic CartoDB.js template](https://github.com/CartoDB/cartodb.js/blob/develop/examples/easy.html)
 
+http://bl.ocks.org/piensaenpixel/5d8f2c520f66325a2198
+
 Related: 
 [CartoDB Css Styleguide](https://github.com/CartoDB/styleguide)
 http://cartodb.github.io/styleguide/
